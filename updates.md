@@ -11,3 +11,6 @@
 
 ## 49
 *Build 49: new layouts with APCs on Eucadia, Omega Factory and Tau Crater; new \"+\" layouts with both dropships and APCs on Eucadia, Island Outpost, The Badlands, Destroyed Capitol and Archipelago; North Run now has Warhawks on both pads; Island Outpost's main bases now have a second spawn point at the back of the base; removed the tank from Island Outpost's Main Base deathmatch layouts; jetpacks spawn faster; red team air mines are now brighter and easier to see; the flak turret is a little less accurate and its recoil matches its fire rate; mouse and keyboard sniper shots on soldiers now count over more of the torso; mercy rule messages now show in every language; new account names need at least 3 characters and 2 letters or numbers; fixed mouse look not working on Linux X11 desktops.*
+
+## 50
+*Build 50: dedicated servers now recover after a server restart; fixed the Steam Deck controller showing as Player 2 in Gaming Mode; controller names are now easier to read; fixed letter keys not working on some Linux Wayland desktops; new Bonus 21 paint for the Warhawk and Nemesis; fixed tank shells sometimes hitting aircraft they missed; mouse and keyboard sniper shots on soldiers now count over less of the torso when hardscoped; fixed the hit sound playing on missed sniper shots.*
