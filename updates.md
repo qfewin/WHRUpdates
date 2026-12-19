@@ -14,3 +14,6 @@
 
 ## 50
 *Build 50: dedicated servers now recover after a server restart; fixed the Steam Deck controller showing as Player 2 in Gaming Mode; controller names are now easier to read; fixed letter keys not working on some Linux Wayland desktops; new Bonus 21 paint for the Warhawk and Nemesis; fixed tank shells sometimes hitting aircraft they missed; mouse and keyboard sniper shots on soldiers now count over less of the torso when hardscoped; fixed the hit sound playing on missed sniper shots.*
+
+## 51
+*Build 51: fixed PS3 players seeing a PC host's plane skip; the rank box in the HUD now fits each rank's icon, and is never smaller than the smallest original box; fixed the highlighted row in the Create Game rotation list looking too dark; fixed a hard edge on the sun's glow at a wide field of view; Linux: choose where to install the game, including an SD card, and move an existing install.*
